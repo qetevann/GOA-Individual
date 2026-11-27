@@ -3,21 +3,29 @@
 
 console.log('qeti')
 
-//2.
+
+// 2.
+
 console.log(true)
+
 
 // 3.
 
 console.log(5)
 
+
 // 4.
+
 console.log('qetevan'.length)
 
-//5.
+
+// 5.
 
 console.log('makhar'+'ashvili')
 
-//6.
+
+// 6.
+
 console.log(1 + 1)
 console.log(1-1)
 console.log(1*1)
@@ -26,20 +34,23 @@ console.log(1%1)
 console.log(1**1)
 
 
-//7.
+// 7.
 
 console.log('QETEVAN'.toLowerCase())
 
-//8. 
+
+// 8. 
 
 console.log('makharashvili'.toUpperCase())
 
-//9.
+
+// 9.
 
 console.log('tbilisi'.startsWith('t'))
 
 
-//10.
+// 10.
+
 console.log('hidroeleqtrosadguri'.slice(5, 12))
 console.log('hidroeleqtrosadguri'.slice(0, 5))
 
@@ -57,6 +68,7 @@ console.log('qetevan'.repeat(10))
 // 13.
 
 console.log('qetevanu'.replace('u', 'a'))
+
 
 //14.
 
