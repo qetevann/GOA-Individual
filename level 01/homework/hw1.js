@@ -44,9 +44,10 @@ console.log(name2)
 3. შეამოწმე, იწყება თუ არა ტექსტი "i love"-ით.
 4. დაბეჭდე ტექსტის სიგრძე. */
 
-const sentence = "I love programming. Programming is interesting."
-// const sentence2 = sentence.replaceAll('Programming', 'JavaScript')
-// const sentence2 = sentence2.toLowerCase()
+const sentence = "I love programming. programming is interesting."
+const sentence2 = sentence.replaceAll('programming', 'JavaScript')
+const sent = sentence2.toLowerCase()
+console.log(sent.startsWith('I love'))
 
 
 /* 5) სახელის დამუშავება
