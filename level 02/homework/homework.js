@@ -185,9 +185,9 @@ if(money2 >= 200 && isMember == true){
 // 11.
 
 
-let health = 75;
+let health = 75
 let level = 10;
-let coins = 120;
+let coins = 120
 let isAlive = true;
 
 if(isAlive == true && health > 50){
@@ -207,8 +207,8 @@ if(isAlive == true && health > 50){
 let x2 = 20;
 let y2 = 15;
 let z2 = 30;
-let isActive2 = true;
-let isPremium = false;
+let isActive2 = true
+let isPremium = false
 
 if(x2 > y2 && z2 >x2){
     console.log('condition 1')
