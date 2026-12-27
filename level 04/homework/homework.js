@@ -204,3 +204,81 @@ switch (true){
 
 
 // 9. 
+
+
+let character = "Warrior";
+let health = 75;
+let level = 20;
+
+switch (true){
+
+    case character === 'warrior' && health > 50:
+        console.log('warrior ready')
+        break;
+    case character === 'mage' && health > 30:
+        console.log('mage ready')
+        break;
+    case health <= 0:
+        console.log('character defeated')
+        break;
+    case health > 0 && health <= 30:
+        console.log('critical health')
+        break;
+    case level > 50 && health > 70:
+        console.log('elite player')
+        break;
+    default:
+        console.log('unknown status')
+}
+
+
+// 10.
+
+let drink = "coffee";
+let size = "large";
+let temperature = "hot";
+
+switch (true){
+    case drink === '' || size === '':
+        console.log('incomplete order')
+        break
+    case drink === 'coffee' && size === 'large':
+        console.log('large coffee ordered')
+        break
+    case drink === 'tea' && temperature === 'cold':
+        console.log('ice tea ordered')
+        break
+    case (drink === 'coffee' || drink === 'tea') &&
+        size !== 'small' &&
+        size !== 'medium' &&
+        size !== 'large':
+        console.log('invalid size')
+        break
+    case drink === 'juice' && temperature === 'cold':
+        console.log('cold juice ordered')
+        break
+    default:
+        console.log('unavailable drink')
+}
+
+
+// 11.
+
+let username2 = 'giorgi'
+let isVerified = true
+let purchaseCount = 12
+
+let status = !username
+
+!username ? 'guest' : isVerified ? purchaseCount >= 10 ? 'vip customer' :'regular customer' : 'unverified user'
+
+console.log(status)
+
+
+// 12.
+
+let playerName = "Alex";
+let level1 = 25;
+let completedMissions = 8;
+let hasReward = true;
+
